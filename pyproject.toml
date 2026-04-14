@@ -3,6 +3,7 @@ name = "cskube"
 version = "0.1.0"
 description = "kubectl exec into all pods of a job in iTerm2 split panes with broadcast input"
 readme = "README.md"
+license = "GPL-2.0-only"
 requires-python = ">=3.10"
 dependencies = [
     "iterm2",
